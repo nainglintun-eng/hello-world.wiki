@@ -1,0 +1,1 @@
+Try delete wiki page
